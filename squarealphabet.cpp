@@ -1,0 +1,83 @@
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int n;
+//     cout << "Enter the number: ";
+//     cin >> n;
+//     for (int i = 1; i <= n; i++) // outer loop
+//     {
+//         for (int j = 1; j <= n; j++) // inner loop 
+//         {
+//             cout <<'A'<<" "; // star ko double comma ya single comma  ke ander kiuki character hai 
+//         }
+//         cout << endl;
+//     }
+// }
+
+
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int n;
+//     cout << "Enter the number: ";
+//     cin >> n;
+//     for (int i = 1; i <= n; i++) // outer loop
+//     {
+//         for (int j = 1; j <= n; j++) // inner loop 
+//         {
+//             cout <<'a'<<" "; // star ko double comma ya single comma  ke ander kiuki character hai 
+//         }
+//         cout << endl;
+//     }
+// }
+
+
+
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int n;
+//     cout << "Enter the number: ";
+//     cin >> n;
+//     for (int i = 1; i <= n; i++) // outer loop
+//     {
+//         char ch = 'A';
+//         for (int j = 1; j <= n; j++) // inner loop 
+//         {
+//             cout <<ch<<" "; // star ko double comma ya single comma  ke ander kiuki character hai 
+//             ch = ch+1;
+//         }
+//         cout << endl;
+//     }
+// }
+
+
+
+#include <iostream>
+using namespace std;
+int main()
+{
+    int n;
+    cout << "Enter the number: ";
+    cin >> n;
+        char ch = 'A';
+    for (int i = 1; i <= n; i++) // outer loop
+    {
+        
+        for (int j = 1; j <= n; j++) // inner loop 
+        {
+            cout <<ch<<" "; // star ko double comma ya single comma  ke ander kiuki character hai 
+            ch = ch+1;
+        }
+        cout << endl;
+    }
+}
+
+
+
+
